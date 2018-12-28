@@ -4,7 +4,7 @@ In the actual program, the [Adafruit_MAX31865][2] is used to obtain values from 
 
 ## Pi2Ard
 ### connect()
-* Arguments: `const int baudRate`
+* Arguments: `const int &baudRate`
 
 Calls `Serial.begin(baudRate)`
 
